@@ -1,38 +1,86 @@
-.App {
+/* Base layout */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #000; /* Black background */
+  color: #f119d5; /* Electric blue text */
+}
+
+/* Container */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+  background-color: #111;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #f50d81;
+}
+
+/* Headings */
+h2, h4 {
   text-align: center;
+  color: #df1692;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Form elements */
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #e91d94;
+  border-radius: 5px;
+  background-color: #222;
+  color: #ff009d;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+input::placeholder, textarea::placeholder {
+  color: #888;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* Buttons */
+button {
+  background-color: #f71cd2;
+  color: black;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+  font-weight: bold;
 }
 
-.App-link {
-  color: #61dafb;
+button:hover {
+  background-color: #cc0070;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #222;
+  color: #da17a9;
+}
+
+th, td {
+  border: 1px solid #f713ab;
+  padding: 8px;
+  text-align: left;
+}
+
+thead {
+  background-color: #000;
+}
+
+/* Centered login/register */
+.login-container {
+  max-width: 400px;
+  margin: auto;
+  margin-top: 100px;
+  padding: 30px;
+  background-color: #111;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ff0095;
+  text-align: center;
 }
